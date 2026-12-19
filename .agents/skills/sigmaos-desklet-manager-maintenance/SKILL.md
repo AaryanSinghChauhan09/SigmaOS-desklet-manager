@@ -1,6 +1,6 @@
 ---
 name: sigmaos-desklet-manager-maintenance
-description: Maintain SigmaOS-desklet-manager (system): SigmaOS desklet manager for desktop widgets and applets
+description: "Maintain SigmaOS-desklet-manager (system): SigmaOS desklet manager for desktop widgets and applets"
 ---
 
 # SigmaOS-desklet-manager Maintenance & Parity Skill
