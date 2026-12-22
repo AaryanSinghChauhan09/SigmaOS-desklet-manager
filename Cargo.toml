@@ -3,7 +3,7 @@ name = "sigmaos_desklet_manager"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS desklet-manager component SigmaOS-native component"
+description = "SigmaOS desklet manager for desktop widgets and applets"
 
 [lib]
 name = "sigmaos_desklet_manager"
