@@ -4,7 +4,7 @@ SigmaOS desklet manager for desktop widgets and applets
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-desklet-manager`
 - **Depends on:** SigmaOS-system
 - **Maturity:** Implemented
 - **Language:** rust
