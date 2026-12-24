@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-desklet-manager
-- **Description:** SigmaOS desklet manager for desktop widgets and applets
+- **Description:** Desklet manager for desktop widgets and applets
 - **Implementation:** Rust — 3 source file(s), ~328 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Consolidated
 - **Tests:** `tests/` present · **CI workflows:** 3

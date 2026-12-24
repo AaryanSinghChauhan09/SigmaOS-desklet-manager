@@ -1,6 +1,6 @@
 # SigmaOS-desklet-manager Component Wiki
 
-SigmaOS desklet manager for desktop widgets and applets
+Desklet manager for desktop widgets and applets
 
 ## Component contract
 

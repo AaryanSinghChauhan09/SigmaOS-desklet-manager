@@ -1,10 +1,10 @@
 # SigmaOS-desklet-manager
 
-SigmaOS desklet manager for desktop widgets and applets
+Desklet manager for desktop widgets and applets
 
 ## Overview
 
-`SigmaOS-desklet-manager` — SigmaOS desklet manager for desktop widgets and applets. It follows the fleet-wide
+`SigmaOS-desklet-manager` — Desklet manager for desktop widgets and applets. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

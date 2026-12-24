@@ -3,7 +3,7 @@ name = "SigmaOS-desklet-manager"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS desklet manager for desktop widgets and applets"
+description = "Desklet manager for desktop widgets and applets"
 license = "GPL-3.0-or-later"
 upstream = []
 

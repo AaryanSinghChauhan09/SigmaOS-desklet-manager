@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS desklet manager for desktop widgets and applets
+- **Description:** Desklet manager for desktop widgets and applets
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-desklet-manager` · Version `0.1.0` · Kind `desktop_core` · Category `Desktop/UI`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

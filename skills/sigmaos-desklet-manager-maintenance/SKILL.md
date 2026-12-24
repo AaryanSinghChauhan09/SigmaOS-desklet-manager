@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-desklet-manager` code, tests, manifes
 |-------|-------|
 | **Name** | `SigmaOS-desklet-manager` |
 | **Kebab** | `desklet-manager` |
-| **Description** | SigmaOS desklet manager for desktop widgets and applets |
+| **Description** | Desklet manager for desktop widgets and applets |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |

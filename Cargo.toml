@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-desklet-manager"
-description = "SigmaOS desklet manager for desktop widgets and applets"
+description = "Desklet manager for desktop widgets and applets"
 
 [lib]
 name = "sigmaos_desklet_manager"

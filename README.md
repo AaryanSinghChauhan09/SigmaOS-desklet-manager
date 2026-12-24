@@ -1,6 +1,6 @@
 # SigmaOS-desklet-manager
 
-- **Description:** SigmaOS desklet manager for desktop widgets and applets
+- **Description:** Desklet manager for desktop widgets and applets
 - **Language:** rust · **Maturity:** Consolidated
 - **Implementation:** Rust crate — 2 source file(s), ~318 non-empty LOC
 - **Tests:** `tests/` present
